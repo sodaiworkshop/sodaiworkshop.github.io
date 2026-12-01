@@ -8,7 +8,7 @@
 
 *(Previously known as DevOpsSustain — International Workshop on DevOps for Sustainability)*
 
-**Location, date, and venue: to be announced.**
+**Co-located with the [18th ACM/SPEC International Conference on Performance Engineering (ICPE 2027)](https://icpe2027.spec.org/), Gothenburg, Sweden. The exact workshop date will be announced soon.**
 
 ### Call for Papers
 
@@ -30,7 +30,7 @@ Topics of interest include, but are not limited to:
 
 ### Workshop Format
 
-SODAI 2027 is planned as a half-day workshop. The program will tentatively include a keynote, presentations of technical research/experience papers, ideas/visions/reflections or work-in-progress papers, demos, and industry presentations.
+SODAI 2027 is planned as a half-day, in-person workshop co-located with [ICPE 2027](https://icpe2027.spec.org/) in Gothenburg, Sweden. The program will tentatively include a keynote, presentations of technical research/experience papers, ideas/visions/reflections or work-in-progress papers, demos, and industry presentations.
 
 ### Submission
 
@@ -44,7 +44,7 @@ We accept three types of submissions, as described below. The page limits includ
 
 - **Extended Abstract** (for presentations only, up to 2 pages): This track is defined for demos or industry presentations.
 
-Papers should be prepared using the ACM double-column conference proceedings format (in LaTeX, ``\documentclass[sigconf,screen,review,anonymous]{acmart}``). The submission site and detailed formatting and publication requirements will be announced once the co-located venue is confirmed.
+Papers should be prepared using the ACM double-column conference proceedings format (in LaTeX, ``\documentclass[sigconf,screen,review,anonymous]{acmart}``). Accepted papers are expected to be published by ACM in the ICPE 2027 companion proceedings (to be confirmed by the conference). Detailed formatting and publication requirements will be announced soon.
 
 In order to ensure the fairness of the reviewing process, the workshop will employ a double-anonymous review process where reviewers (except PC chairs) do not know the identity of authors, and authors do not know the identity of reviewers. Papers submitted must not reveal the authors’ identities in any way. More details about the double-anonymous review process will be provided closer to the submission deadline.
 
